@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>the Style Scene – Fashion Finds</title>
+  <meta charset="UTF-8">
+  <meta name="description" content="Trending fashion picks for USA shoppers">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>the Style Scene</h1>
+  <p>Trendy Fashion Picks for USA</p>
+</header>
+
+<section class="products">
+  <div class="card">
+    <img src="dress.jpg">
+    <h3>Women Summer Dress</h3>
+    <p>Perfect outfit for summer vibes</p>
+    <a href="YOUR_AFFILIATE_LINK" target="_blank">Buy on Amazon</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026the Style Scene</p>
+</footer>
+
+</body>
+</html>
